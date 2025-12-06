@@ -1,0 +1,19 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Bb]ackup*/
+[Uu]serSettings/
+[Ss]creenshots/
+
+# VS / Rider / VSCode
+.vs/
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
